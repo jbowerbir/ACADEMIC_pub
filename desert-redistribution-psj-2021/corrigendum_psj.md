@@ -14,7 +14,7 @@ With the data corrected, the main text’s findings and interpretation stand. Th
 
 ## Table 1 (corrected, 991 respondents, corrected weights)
 
-| Variable | Y_gov Model 1 | Y_gov Model 2 | Y_gov Model 3 | Y_tax Model 1 | Y_tax Model 2 | Y_tax Model 3 |
+| Variable | Y_gov_fix_gap Model 1 | Y_gov_fix_gap Model 2 | Y_gov_fix_gap Model 3 | Y_prog_tax Model 1 | Y_prog_tax Model 2 | Y_prog_tax Model 3 |
 |---|---|---|---|---|---|---|
 | Definition | −0.350** | −0.462*** | −0.471*** | 0.163 | 0.093 | 0.074 |
 | | (0.139) | (0.121) | (0.125) | (0.135) | (0.124) | (0.123) |
@@ -52,4 +52,4 @@ With the data corrected, the main text’s findings and interpretation stand. Th
 | R² | 0.4998 | 0.5525 | 0.5937 | 0.4202 | 0.4454 | 0.4728 |
 | Adj. R² | 0.4671 | 0.5232 | 0.5661 | 0.3822 | 0.4091 | 0.4370 |
 
-Coefficients with robust standard errors in parentheses; \* p < 0.10, \*\* p < 0.05, \*\*\* p < 0.01. Y_gov is Y_gov_fix_gap and Y_tax is Y_prog_tax. Coefficients that round to zero keep their sign. N is 962 because 29 respondents have no Definition score.
+Coefficients with robust standard errors in parentheses; \* p < 0.10, \*\* p < 0.05, \*\*\* p < 0.01. Coefficients that round to zero keep their sign. N is 962 because 29 respondents have no Definition score.
